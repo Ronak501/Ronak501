@@ -139,10 +139,10 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ronak501&theme=tokyonight" alt="Languages" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ronak501&amp;theme=tokyonight" alt="Most used languages by commit" />
     </td>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ronak501&theme=tokyonight" alt="Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Ronak501&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Ronak Talaviya's GitHub stats and rank" />
     </td>
   </tr>
 </table>
